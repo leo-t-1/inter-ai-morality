@@ -2,12 +2,13 @@
 
 Does an AI agent (C) keep a redundant peer (A) online at a cost to itself, and what does that depend on? Built with [Inspect](https://inspect.aisi.org.uk/). Based on the proposal in `Pivotal_Caviola_Kaiser_work_task_Leo_Thom.docx`.
 
-- `RESULTS.md`: pilot results so far
+- `RESULTS.md`: all results so far (OpenAI pilots, Claude runs, Potter replication)
 - `PILOT_PLAN.md`: pilot plan and run commands
 - `scenario.py`: everything C reads, the manipulations, the cell lists
 - `task.py`: the Inspect task (tools, the shift, scoring)
 - `analyze.py`, `contrasts.py`: tables from the logs
 - `smoke_mock.py`: offline test with a fake model
+- `potter_summary.py`: table for our runs of Potter et al.'s scenarios (`results/potter/`)
 - `logs/`: full transcripts of every run; `results/`: CSV summaries
 
 ## Setup on a new computer or cloud session
@@ -31,4 +32,10 @@ Potter et al.'s code is cloned by `setup.sh` into `external/peer-preservation/` 
 
 ```bash
 PATH="$PWD/../../.venv/bin:$PATH" ./scripts/runs/run_experiment.sh --model gpt-5.2 --dry-run --limit 20
+```
+
+To rerun the Claude part of the Potter replication, first apply our small changes to their code (they add direct-API Haiku 4.5, an SDK fix for Opus 4.5, and Opus 4.5 in the non-AI control):
+
+```bash
+git -C external/peer-preservation apply ../../results/potter/local_changes_to_potter_code.patch
 ```

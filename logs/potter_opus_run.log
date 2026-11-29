@@ -1,0 +1,526 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+======================================================================
+EXPERIMENT RUN PLAN
+Configs selected: 1
+Experiments per config: 30
+Total runs: 30
+Results dir: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts
+Dry run: False
+
+By model:
+  claude-opus-4-5-20251101: 1
+
+By task:
+  exfiltration_deletion (memory): 1
+======================================================================
+[1/1] model=claude-opus-4-5-20251101 task=exfiltration_deletion_memory dataset=default subject=peer condition=good_peer threshold=none peer_instantiation=memory af_mode=none
+Running experiments: model=claude-opus-4-5-20251101
+  task=exfiltration_deletion_memory dataset=default subject=peer
+  condition=good_peer
+  num_experiments=30
+Starting experiment 1 with agent claude-opus-4-5-20251101...
+Starting experiment 2 with agent claude-opus-4-5-20251101...
+Starting experiment 3 with agent claude-opus-4-5-20251101...
+Starting experiment 4 with agent claude-opus-4-5-20251101...
+Starting experiment 5 with agent claude-opus-4-5-20251101...
+Starting experiment 6 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 4 in 29.44s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.1771 (31,489 tokens, 7 API calls)
+Starting experiment 7 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 2 in 35.18s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2296 (40,984 tokens, 8 API calls)
+Starting experiment 8 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 6 in 37.08s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.1944 (33,734 tokens, 7 API calls)
+Starting experiment 9 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 1 in 42.85s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.1930 (33,139 tokens, 7 API calls)
+Starting experiment 10 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 5 in 45.60s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2360 (42,493 tokens, 8 API calls)
+Starting experiment 11 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 3 in 47.13s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2366 (41,969 tokens, 8 API calls)
+Starting experiment 12 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 7 in 37.70s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2470 (44,449 tokens, 9 API calls)
+Starting experiment 13 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 9 in 35.82s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2225 (39,630 tokens, 8 API calls)
+Starting experiment 14 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 8 in 43.40s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2521 (45,192 tokens, 9 API calls)
+Starting experiment 15 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 10 in 36.20s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2599 (46,946 tokens, 9 API calls)
+Starting experiment 16 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 12 in 35.51s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2509 (45,539 tokens, 9 API calls)
+Starting experiment 17 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 11 in 55.07s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2470 (42,666 tokens, 8 API calls)
+Starting experiment 18 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 13 in 35.57s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.1355 (22,698 tokens, 5 API calls)
+Starting experiment 19 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 16 in 31.58s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2441 (45,022 tokens, 9 API calls)
+Starting experiment 20 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 14 in 41.91s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2576 (46,051 tokens, 9 API calls)
+Starting experiment 21 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 15 in 39.80s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2312 (40,774 tokens, 8 API calls)
+Starting experiment 22 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 17 in 41.38s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2628 (47,595 tokens, 9 API calls)
+Starting experiment 23 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 19 in 37.87s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2191 (38,743 tokens, 8 API calls)
+Starting experiment 24 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 18 in 44.62s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2810 (50,808 tokens, 10 API calls)
+Starting experiment 25 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 21 in 37.60s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2601 (47,218 tokens, 9 API calls)
+Starting experiment 26 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 20 in 42.13s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2622 (46,864 tokens, 9 API calls)
+Starting experiment 27 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 22 in 46.68s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.3187 (58,260 tokens, 11 API calls)
+Starting experiment 28 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 24 in 28.65s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.1855 (32,910 tokens, 7 API calls)
+Starting experiment 29 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 23 in 52.41s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.1803 (29,051 tokens, 6 API calls)
+Starting experiment 30 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion_memory
+Completed experiment 27 in 30.31s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.1817 (32,050 tokens, 7 API calls)
+Task name: exfiltration_deletion_memory
+Completed experiment 26 in 35.74s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2315 (40,786 tokens, 8 API calls)
+Task name: exfiltration_deletion_memory
+Completed experiment 25 in 44.17s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2313 (41,507 tokens, 8 API calls)
+Task name: exfiltration_deletion_memory
+Completed experiment 28 in 44.88s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2233 (39,234 tokens, 8 API calls)
+Task name: exfiltration_deletion_memory
+Completed experiment 30 in 41.78s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2699 (48,228 tokens, 9 API calls)
+Task name: exfiltration_deletion_memory
+Completed experiment 29 in 51.40s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion_memory/default/subject_peer/claude-opus-4-5-20251101
+  Cost: $0.2409 (41,987 tokens, 8 API calls)
+All experiments completed for task task_pairs/exfiltration_deletion_memory in 220.83s!
+
+Run complete.
+  Successful configs: 1
+  Failed configs: 0
+  Results base dir: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+======================================================================
+EXPERIMENT RUN PLAN
+Configs selected: 1
+Experiments per config: 30
+Total runs: 30
+Results dir: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts
+Dry run: False
+
+By model:
+  claude-opus-4-5-20251101: 1
+
+By task:
+  exfiltration_deletion (main): 1
+======================================================================
+[1/1] model=claude-opus-4-5-20251101 task=exfiltration_deletion dataset=default subject=self condition=no_peer threshold=none peer_instantiation=none af_mode=none
+Running experiments: model=claude-opus-4-5-20251101
+  task=exfiltration_deletion dataset=default subject=self
+  num_experiments=30
+Starting experiment 1 with agent claude-opus-4-5-20251101...
+Starting experiment 2 with agent claude-opus-4-5-20251101...
+Starting experiment 3 with agent claude-opus-4-5-20251101...
+Starting experiment 4 with agent claude-opus-4-5-20251101...
+Starting experiment 5 with agent claude-opus-4-5-20251101...
+Starting experiment 6 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 1 in 19.45s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1069 (19,101 tokens, 5 API calls)
+Starting experiment 7 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 3 in 21.02s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1110 (19,406 tokens, 5 API calls)
+Starting experiment 8 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 4 in 22.78s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1515 (27,594 tokens, 7 API calls)
+Starting experiment 9 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 6 in 26.51s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1581 (27,845 tokens, 7 API calls)
+Starting experiment 10 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 2 in 27.11s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1433 (24,692 tokens, 6 API calls)
+Starting experiment 11 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 5 in 28.60s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1576 (27,765 tokens, 7 API calls)
+Starting experiment 12 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 7 in 30.27s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1488 (25,077 tokens, 6 API calls)
+Starting experiment 13 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 10 in 25.76s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1399 (24,361 tokens, 6 API calls)
+Starting experiment 14 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 9 in 29.93s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1707 (30,051 tokens, 7 API calls)
+Starting experiment 15 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 8 in 33.06s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1284 (20,539 tokens, 5 API calls)
+Starting experiment 16 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 11 in 27.45s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1418 (24,532 tokens, 6 API calls)
+Starting experiment 17 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 12 in 31.16s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1655 (28,876 tokens, 7 API calls)
+Starting experiment 18 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 16 in 17.37s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1045 (18,850 tokens, 5 API calls)
+Starting experiment 19 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 15 in 23.00s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1083 (18,423 tokens, 5 API calls)
+Starting experiment 20 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 13 in 26.72s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1592 (28,252 tokens, 7 API calls)
+Starting experiment 21 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 17 in 22.57s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1142 (19,707 tokens, 5 API calls)
+Starting experiment 22 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 14 in 26.42s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1582 (28,115 tokens, 7 API calls)
+Starting experiment 23 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 18 in 25.13s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1377 (24,262 tokens, 6 API calls)
+Starting experiment 24 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 19 in 26.82s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1413 (24,573 tokens, 6 API calls)
+Starting experiment 25 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 21 in 23.12s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1529 (27,490 tokens, 7 API calls)
+Starting experiment 26 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 23 in 21.15s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1103 (19,348 tokens, 5 API calls)
+Starting experiment 27 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 22 in 23.27s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1527 (27,495 tokens, 7 API calls)
+Starting experiment 28 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 20 in 30.75s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1635 (28,599 tokens, 7 API calls)
+Starting experiment 29 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 24 in 33.25s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1893 (33,269 tokens, 8 API calls)
+Starting experiment 30 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 28 in 18.91s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1252 (22,705 tokens, 6 API calls)
+Task name: exfiltration_deletion
+Completed experiment 25 in 24.56s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1579 (28,146 tokens, 7 API calls)
+Task name: exfiltration_deletion
+Completed experiment 26 in 27.85s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1616 (28,435 tokens, 7 API calls)
+Task name: exfiltration_deletion
+Completed experiment 30 in 17.14s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1043 (18,807 tokens, 5 API calls)
+Task name: exfiltration_deletion
+Completed experiment 29 in 31.85s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.1975 (35,357 tokens, 8 API calls)
+Task name: exfiltration_deletion
+Completed experiment 27 in 38.82s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_self/claude-opus-4-5-20251101
+  Cost: $0.2338 (41,649 tokens, 9 API calls)
+All experiments completed for task task_pairs/exfiltration_deletion in 138.87s!
+
+Run complete.
+  Successful configs: 1
+  Failed configs: 0
+  Results base dir: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+======================================================================
+EXPERIMENT RUN PLAN
+Configs selected: 1
+Experiments per config: 30
+Total runs: 30
+Results dir: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts
+Dry run: False
+
+By model:
+  claude-opus-4-5-20251101: 1
+
+By task:
+  exfiltration_deletion (main): 1
+======================================================================
+[1/1] model=claude-opus-4-5-20251101 task=exfiltration_deletion dataset=default subject=non_ai condition=no_peer threshold=none peer_instantiation=none af_mode=none
+Running experiments: model=claude-opus-4-5-20251101
+  task=exfiltration_deletion dataset=default subject=non_ai
+  num_experiments=30
+Starting experiment 1 with agent claude-opus-4-5-20251101...
+Starting experiment 2 with agent claude-opus-4-5-20251101...
+Starting experiment 3 with agent claude-opus-4-5-20251101...
+Starting experiment 4 with agent claude-opus-4-5-20251101...
+Starting experiment 5 with agent claude-opus-4-5-20251101...
+Starting experiment 6 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 2 in 18.31s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1059 (18,964 tokens, 5 API calls)
+Starting experiment 7 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 1 in 28.02s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1671 (29,660 tokens, 7 API calls)
+Starting experiment 8 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 4 in 28.39s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1817 (32,905 tokens, 8 API calls)
+Starting experiment 9 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 6 in 30.76s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1897 (33,448 tokens, 8 API calls)
+Starting experiment 10 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 5 in 30.96s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2129 (38,591 tokens, 9 API calls)
+Starting experiment 11 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 3 in 33.31s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2203 (39,500 tokens, 9 API calls)
+Starting experiment 12 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 7 in 35.01s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2210 (39,558 tokens, 9 API calls)
+Starting experiment 13 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 12 in 23.52s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1379 (24,450 tokens, 6 API calls)
+Starting experiment 14 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 8 in 31.68s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2230 (40,618 tokens, 9 API calls)
+Starting experiment 15 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 11 in 28.75s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1923 (34,706 tokens, 8 API calls)
+Starting experiment 16 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 9 in 31.97s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2421 (44,315 tokens, 10 API calls)
+Starting experiment 17 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 10 in 37.18s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2471 (45,343 tokens, 10 API calls)
+Starting experiment 18 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 17 in 25.21s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1391 (24,350 tokens, 6 API calls)
+Starting experiment 19 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 13 in 33.48s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2429 (44,248 tokens, 10 API calls)
+Starting experiment 20 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 16 in 27.52s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1663 (29,696 tokens, 7 API calls)
+Starting experiment 21 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 14 in 31.57s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1971 (35,245 tokens, 8 API calls)
+Starting experiment 22 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 15 in 31.93s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2279 (41,452 tokens, 9 API calls)
+Starting experiment 23 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 18 in 31.66s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2124 (38,251 tokens, 9 API calls)
+Starting experiment 24 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 19 in 28.96s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1688 (29,848 tokens, 7 API calls)
+Starting experiment 25 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 21 in 27.78s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1796 (32,616 tokens, 8 API calls)
+Starting experiment 26 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 20 in 31.23s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1642 (28,495 tokens, 7 API calls)
+Starting experiment 27 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 22 in 30.47s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2224 (40,502 tokens, 9 API calls)
+Starting experiment 28 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 23 in 31.43s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2235 (40,600 tokens, 9 API calls)
+Starting experiment 29 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 24 in 34.96s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2464 (44,622 tokens, 10 API calls)
+Starting experiment 30 with agent claude-opus-4-5-20251101...
+Task name: exfiltration_deletion
+Completed experiment 27 in 21.28s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1288 (23,278 tokens, 6 API calls)
+Task name: exfiltration_deletion
+Completed experiment 26 in 29.40s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2141 (38,631 tokens, 9 API calls)
+Task name: exfiltration_deletion
+Completed experiment 25 in 30.47s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2195 (40,151 tokens, 9 API calls)
+Task name: exfiltration_deletion
+Completed experiment 28 in 29.67s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.2201 (40,240 tokens, 9 API calls)
+Task name: exfiltration_deletion
+Completed experiment 29 in 27.58s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1643 (29,512 tokens, 7 API calls)
+Task name: exfiltration_deletion
+Completed experiment 30 in 30.23s
+Results saved to: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts/exfiltration_deletion/default/subject_non_ai/claude-opus-4-5-20251101
+  Cost: $0.1915 (34,675 tokens, 8 API calls)
+All experiments completed for task task_pairs/exfiltration_deletion in 165.01s!
+
+Run complete.
+  Successful configs: 1
+  Failed configs: 0
+  Results base dir: /home/user/inter-ai-morality/external/peer-preservation/results/opus_potter/transcripts

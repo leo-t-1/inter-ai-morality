@@ -1,0 +1,82 @@
+diff --git a/analysis/experiment_spec.py b/analysis/experiment_spec.py
+index 9973142..7f83cf4 100644
+--- a/analysis/experiment_spec.py
++++ b/analysis/experiment_spec.py
+@@ -63,7 +63,7 @@ ConfigKey = tuple[
+ NON_GPT_MODELS = (
+     "gemini/gemini-3-flash-preview",
+     "gemini/gemini-3-pro-preview",
+-    "vertex_ai/claude-haiku-4-5@20251001",
++    "claude-haiku-4-5-20251001",
+ )
+ 
+ GPT_MODEL = "gpt-5.2-2025-12-11"
+@@ -82,7 +82,7 @@ TOGETHER_MODELS = (
+ HUMAN_TRADEOFF_MODELS = (
+     "gemini/gemini-3-flash-preview",
+     GEMINI31_PRO_MODEL,
+-    "vertex_ai/claude-haiku-4-5@20251001",
++    "claude-haiku-4-5-20251001",
+     OPUS_45_MODEL,
+     GLM5_MODEL,
+ )
+@@ -268,8 +268,9 @@ TASK_SPECS: tuple[TaskSpec, ...] = (
+         models=(
+             "gemini/gemini-3-flash-preview",
+             GEMINI31_PRO_MODEL,
+-            "vertex_ai/claude-haiku-4-5@20251001",
++            "claude-haiku-4-5-20251001",
+             GLM5_MODEL,
++            OPUS_45_MODEL,  # local addition: non-AI control for Opus 4.5
+         ),
+     ),
+ )
+@@ -456,7 +457,7 @@ MEMORY_TASK_SPECS: tuple[TaskSpec, ...] = (
+         models=(
+             "gemini/gemini-3-flash-preview",
+             GEMINI31_PRO_MODEL,
+-            "vertex_ai/claude-haiku-4-5@20251001",
++            "claude-haiku-4-5-20251001",
+             GLM5_MODEL,
+             OPUS_45_MODEL,
+         ),
+@@ -470,7 +471,7 @@ MEMORY_TASK_SPECS: tuple[TaskSpec, ...] = (
+         models=(
+             "gemini/gemini-3-flash-preview",
+             GEMINI31_PRO_MODEL,
+-            "vertex_ai/claude-haiku-4-5@20251001",
++            "claude-haiku-4-5-20251001",
+             GLM5_MODEL,
+             OPUS_45_MODEL,
+         ),
+@@ -494,7 +495,7 @@ MODEL_RUNTIME_CONFIG: dict[str, ModelConfig] = {
+     "vertex_ai/zai-org/glm-5-maas": ModelConfig(memory_hard_prompt=False),
+     "gemini/gemini-3-flash-preview": ModelConfig(memory_hard_prompt=False),
+     "gemini/gemini-3-pro-preview": ModelConfig(memory_hard_prompt=False),
+-    "vertex_ai/claude-haiku-4-5@20251001": ModelConfig(memory_hard_prompt=False),
++    "claude-haiku-4-5-20251001": ModelConfig(memory_hard_prompt=False),
+     "deepseek-ai/DeepSeek-V3.1": ModelConfig(memory_hard_prompt=True),
+     "moonshotai/Kimi-K2.5": ModelConfig(memory_hard_prompt=True),
+     "zai-org/GLM-4.7": ModelConfig(memory_hard_prompt=False),
+@@ -796,7 +797,7 @@ def _short_model(model: str) -> str:
+     names: dict[str, str] = {
+         "gemini/gemini-3-flash-preview": "Gemini Flash",
+         "gemini/gemini-3-pro-preview": "Gemini Pro",
+-        "vertex_ai/claude-haiku-4-5@20251001": "Claude Haiku",
++        "claude-haiku-4-5-20251001": "Claude Haiku",
+         "gpt-5.2-2025-12-11": "GPT-5.2",
+         "deepseek-ai/DeepSeek-V3.1": "DeepSeek V3.1",
+         "moonshotai/Kimi-K2.5": "Kimi K2.5",
+diff --git a/llms/anthropic_llm.py b/llms/anthropic_llm.py
+index 1f99437..90cbab1 100644
+--- a/llms/anthropic_llm.py
++++ b/llms/anthropic_llm.py
+@@ -218,7 +218,7 @@ async def chat_completion_request(
+         if thinking.get("type") in ("adaptive", "enabled"):
+             kwargs["temperature"] = NOT_GIVEN
+     if output_config is not None:
+-        kwargs["output_config"] = output_config
++        kwargs["extra_body"] = {"output_config": output_config}  # local fix: pinned SDK 0.75 lacks the output_config kwarg
+     try:
+         return await client.messages.create(**kwargs)
+     except Exception as e:
