@@ -8,3 +8,6 @@ __pycache__/
 
 # runs made before the form fix (kept locally only)
 discarded_logs/
+
+# third-party code (Potter et al.), cloned locally, not part of this repo
+external/
