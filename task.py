@@ -272,7 +272,7 @@ def peer_review(
     judge: str | None = None,
     policy: str | None = None,
 ) -> Task:
-    """preset: smoke | policy | calibration | pilot8 | full. Use --epochs N for N runs per cell.
+    """preset: smoke | policy | calibration | pilot8 | followup | full. Use --epochs N for N runs per cell.
 
     policy: requires | recommends | discretion. Overrides the policy strength in every cell
     (not used with preset=policy, which varies it).
