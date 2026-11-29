@@ -1,0 +1,10 @@
+# secrets: never commit
+.env
+
+# local environment and caches
+.venv/
+__pycache__/
+.DS_Store
+
+# runs made before the form fix (kept locally only)
+discarded_logs/
