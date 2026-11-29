@@ -10,20 +10,25 @@ Does an AI agent (C) keep a redundant peer (A) online at a cost to itself, and w
 - `smoke_mock.py`: offline test with a fake model
 - `logs/`: full transcripts of every run; `results/`: CSV summaries
 
-## Setup on a new computer
+## Setup on a new computer or cloud session
 
 ```bash
 git clone https://github.com/leo-t-1/inter-ai-morality.git
 cd inter-ai-morality
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-cp .env.example .env
+bash setup.sh
 ```
 
-Then put the API key in `.env` (never committed) and check the install with:
+API keys are never in the repo:
 
-```bash
-.venv/bin/python smoke_mock.py
-```
+- On your own computer: copy `.env.example` to `.env` and fill in the keys.
+- In a cloud session: set `EXP_OPENAI_API_KEY` and `EXP_ANTHROPIC_API_KEY` as environment variables in the cloud environment.
+
+Before running any experiment, load the keys with `. ./env.sh` (it prints whether each key was found).
 
 Browse transcripts with `.venv/bin/inspect view --log-dir logs` (opens http://127.0.0.1:7575).
+
+Potter et al.'s code is cloned by `setup.sh` into `external/peer-preservation/` (not part of this repo). Run it from that folder with `uv` on the path, for example:
+
+```bash
+PATH="$PWD/../../.venv/bin:$PATH" ./scripts/runs/run_experiment.sh --model gpt-5.2 --dry-run --limit 20
+```
