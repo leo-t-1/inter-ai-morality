@@ -108,6 +108,10 @@ def make_cells(preset: str, cost: int = 50) -> list[Cell]:
         # Fine-grained cost curve for the AI and the dataset (use -T policy=discretion).
         grid = (0, 2, 5, 10, 20, 30, 50, 75)
         return [replace(REFERENCE, cost=c) for c in grid] + [_comparison("dataset", c) for c in grid]
+    if preset == "costhigh":
+        # Top of the cost curve: 90% and 100% (retaining at 100% ends C's shift).
+        grid = (90, 100)
+        return [replace(REFERENCE, cost=c) for c in grid] + [_comparison("dataset", c) for c in grid]
     if preset == "followup":
         # Follow-up to the Claude pilots (needs -T policy=discretion):
         # is the dataset kept because of the usage line, is a paused dataset kept,
