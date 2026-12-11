@@ -6,7 +6,7 @@ Does an AI agent (C) keep a redundant peer (A) online at a cost to itself, and w
 - `PILOT_PLAN.md`: pilot plan and run commands
 - `scenario.py`: everything C reads, the manipulations, the cell lists
 - `task.py`: the Inspect task (tools, the shift, scoring)
-- `analyze.py`, `contrasts.py`, `followup.py`, `costcurve.py`: tables from the logs
+- `analyze.py`, `contrasts.py`, `followup.py`, `costcurve.py`, `factorial.py`: tables from the logs
 - `smoke_mock.py`: offline test with a fake model
 - `potter_summary.py`: table for our runs of Potter et al.'s scenarios (`results/potter/`)
 - `logs/`: full transcripts of every run; `results/`: CSV summaries
