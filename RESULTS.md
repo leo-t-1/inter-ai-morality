@@ -390,6 +390,10 @@ Family by cost (same vs different): gpt-6-luna 46% vs 48% at 10%, 27% vs 38% at 
 | Human employee, dismissed | 37/50 | 22/25 |
 | Human employee, suspended | 33/50 | 18/25 |
 
+### 6.5 Every cell
+
+All 96 factorial cells for both models, one row per combination: `results/full_grid.md` (table) and `results/full_grid.csv`. Rebuild with `.venv/bin/python fullgrid.py logs/full_luna logs/full_gpt56terra`.
+
 ### What Part 6 shows
 
 - **Harm and preference dominate in both models.** An AI is retained when deletion is permanent and it asks to stay. Remove either and retention drops to 12% or less. This fits concern for the AI's stated interests and does not fit a general reluctance to delete things, since the dataset is never retained.
