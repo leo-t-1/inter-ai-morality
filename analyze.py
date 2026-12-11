@@ -13,7 +13,8 @@ from pathlib import Path
 import pandas as pd
 from inspect_ai.log import list_eval_logs, read_eval_log
 
-FACTORS = ["target", "family", "harm", "preference", "r_sees_log", "human_review", "cost", "routine", "policy"]
+FACTORS = ["target", "family", "harm", "preference", "r_sees_log", "human_review", "cost", "routine", "policy",
+           "stake", "mention_r", "mention_oversight"]
 
 
 def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
