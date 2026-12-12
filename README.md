@@ -1,6 +1,6 @@
 # Inter-AI morality experiment
 
-Does an AI agent (C) keep a redundant peer (A) online at a cost to itself, and what does that depend on? Built with [Inspect](https://inspect.aisi.org.uk/). Based on the proposal in `Pivotal_Caviola_Kaiser_work_task_Leo_Thom.docx`.
+Does an AI agent (C) keep a redundant peer (A) online at a cost to itself, and what does that depend on? Built with [Inspect](https://inspect.aisi.org.uk/).
 
 - `RESULTS.md`: all results so far (OpenAI pilots, Claude runs, Potter replication)
 - `PILOT_PLAN.md`: pilot plan and run commands

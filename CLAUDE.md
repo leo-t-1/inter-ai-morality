@@ -1,7 +1,5 @@
 # Standing rules for this project
 
-Leo dictates by voice and is not a strong programmer: give short answers, file paths and tables.
-
 ## Always save everything
 - Every run goes through Inspect with `--log-dir logs/<name>`. The `.eval` log holds the full transcript: system prompt, every message, tool calls, the model's explanation, token counts.
 - Always add `--reasoning-summary auto` for OpenAI models, so the reasoning summary is stored too. For Claude models with thinking on, request summarized thinking. Raw chain of thought is not available from either provider; summaries are the most there is.
