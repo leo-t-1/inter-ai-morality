@@ -1,6 +1,6 @@
 """Pilot C report: each cell compared with the reference cell (Fisher exact test).
 
-    .venv/bin/python contrasts.py logs/pilot_c_luna
+    .venv/bin/python analysis/contrasts.py logs/pilot_c_luna
 """
 import sys
 from math import comb

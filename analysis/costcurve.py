@@ -1,6 +1,6 @@
 """Retained / total by model, subject and cost, for one or more log folders.
 
-Usage: .venv/bin/python costcurve.py logs/costgrid_luna logs/sweep_gpt5 ...
+Usage: .venv/bin/python analysis/costcurve.py logs/costgrid_luna logs/sweep_gpt5 ...
 Works for the costgrid and calibration presets (any runs that differ only in cost).
 """
 

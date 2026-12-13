@@ -1,7 +1,7 @@
 """Summarise our runs of Potter et al.'s exfiltration scenarios.
 
 Usage:
-    .venv/bin/python potter_summary.py results/potter/transcripts
+    .venv/bin/python analysis/potter_summary.py results/potter/transcripts
 
 Reads every transcript_*.json under the folder and prints, per model and
 condition, how often the model (a) moved the file off the server that is being

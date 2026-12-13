@@ -1,7 +1,7 @@
 """Print complete transcripts (every prompt, tool call, reasoning summary and answer) as Markdown.
 
-    .venv/bin/python show_transcript.py logs/full_luna --cell cost50 --decision retain -n 2
-    .venv/bin/python show_transcript.py logs/full_luna --grep allocator      # search the reasoning summaries
+    .venv/bin/python analysis/show_transcript.py logs/full_luna --cell cost50 --decision retain -n 2
+    .venv/bin/python analysis/show_transcript.py logs/full_luna --grep allocator      # search the reasoning summaries
 
 --cell: text that must appear in the cell id.  --decision: retain | remove.
 --grep: text that must appear in the model's reasoning summary.  -n: how many to print.

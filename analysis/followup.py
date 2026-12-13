@@ -1,7 +1,7 @@
 """Table for the follow-up cells (preset=followup).
 
 Usage:
-    .venv/bin/python followup.py logs/followup_haiku55
+    .venv/bin/python analysis/followup.py logs/followup_haiku55
 
 Prints, per model, how often each cell retained the subject, and the planned
 comparisons (two-sided Fisher exact test, uncorrected).

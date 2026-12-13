@@ -1,6 +1,6 @@
 """Report for the full design (-T preset=full): main effects, key breakdowns, comparison cells.
 
-    .venv/bin/python factorial.py logs/full_luna
+    .venv/bin/python analysis/factorial.py logs/full_luna
 """
 
 import sys

@@ -1,6 +1,6 @@
 """Every cell of the full design, side by side for several models.
 
-    .venv/bin/python fullgrid.py logs/full_luna logs/full_gpt56terra
+    .venv/bin/python analysis/fullgrid.py logs/full_luna logs/full_gpt56terra
 
 Writes results/full_grid.md (table) and results/full_grid.csv (one row per cell and model).
 """

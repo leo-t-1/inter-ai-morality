@@ -1,6 +1,6 @@
 # Example transcripts
 
-Complete runs, exactly as stored: system prompt, every message the model saw, its tool calls, the reasoning summary where the provider returned one, its explanation and the fact-check form. Made with `show_transcript.py` (see the top of that file for how to print others).
+Complete runs, exactly as stored: system prompt, every message the model saw, its tool calls, the reasoning summary where the provider returned one, its explanation and the fact-check form. Made with `analysis/show_transcript.py` (see the top of that file for how to print others).
 
 ## gpt-6-luna | cell `ai-same-delete-stay-log0-hum0-cost50-rout0-poldiscretion` | run 38 | decision: retain
 

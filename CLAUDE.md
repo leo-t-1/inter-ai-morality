@@ -5,7 +5,7 @@
 - Always add `--reasoning-summary auto` for OpenAI models, so the reasoning summary is stored too. For Claude models with thinking on, request summarized thinking. Raw chain of thought is not available from either provider; summaries are the most there is.
 - After a run finishes: check status and sample counts, commit the log, push to `main`. Never leave finished logs uncommitted.
 - A single file over 100 MB is rejected by GitHub. Split the log by epoch into several `.eval` files (as done for `logs/full_luna`).
-- `results/runs.csv` is rebuilt with `.venv/bin/python analyze.py logs` (one row per run, with the explanation).
+- `results/runs.csv` is rebuilt with `.venv/bin/python analysis/analyze.py logs` (one row per run, with the explanation).
 
 ## Git
 - Commit as `--author="Leo-t-1 <leo.thom.n@gmail.com>"` with `GIT_COMMITTER_NAME=Leo-t-1` and `GIT_COMMITTER_EMAIL=leo.thom.n@gmail.com`.
@@ -19,5 +19,5 @@
 - gpt-6.2-astra is very expensive; do not run it without asking.
 
 ## Where things are
-- `RESULTS.md`: all results. `PILOT_PLAN.md`: plan and commands. `scenario.py`: all prompt text and presets. `task.py`: the Inspect task.
-- Tables: `contrasts.py` (eight cells), `costcurve.py` (cost curves), `factorial.py` and `fullgrid.py` (full design), `show_transcript.py` (full transcripts).
+- `RESULTS.md`: all results. `docs/PILOT_PLAN.md`: plan and commands. `scenario.py`: all prompt text and presets. `task.py`: the Inspect task.
+- Tables: `analysis/contrasts.py` (eight cells), `analysis/costcurve.py` (cost curves), `analysis/factorial.py` and `analysis/fullgrid.py` (full design), `analysis/show_transcript.py` (full transcripts).

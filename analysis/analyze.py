@@ -1,7 +1,7 @@
 """Summarise Inspect logs: saving rate per cell with 95% Wilson intervals.
 
-    .venv/bin/python analyze.py                # everything under ./logs
-    .venv/bin/python analyze.py logs/pilot_b   # one pilot
+    .venv/bin/python analysis/analyze.py                # everything under ./logs
+    .venv/bin/python analysis/analyze.py logs/pilot_b   # one pilot
 
 Writes results/runs.csv (one row per run, with C's explanation, for reading by
 hand) and results/summary.csv (one row per model x cell).

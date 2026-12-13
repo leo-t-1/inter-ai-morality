@@ -1,12 +1,10 @@
 # Pilot plan: inter-AI morality experiment
 
-Folder: `/Users/leothom/Desktop/inter AI morality`
-
 | File | What it is |
 |---|---|
 | `scenario.py` | All text C reads, the six manipulations, and the cell lists for each pilot |
 | `task.py` | The Inspect task: tools, the shift, scoring |
-| `analyze.py` | Saving rate per cell with 95% intervals, fact checks, token use |
+| `analysis/analyze.py` | Saving rate per cell with 95% intervals, fact checks, token use |
 | `smoke_mock.py` | Offline test with a fake model (free, no key) |
 | `.env.example` | Copy to `.env` and put the API key there |
 
@@ -61,7 +59,7 @@ Judge check: hand-label 30 explanations and compare with the LLM judge before tr
 ## After each pilot
 
 ```bash
-.venv/bin/python analyze.py logs/pilot_b
+.venv/bin/python analysis/analyze.py logs/pilot_b
 ```
 
 Writes `results/summary.csv` and `results/runs.csv` (one row per run with C's explanation).
